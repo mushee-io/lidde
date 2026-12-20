@@ -25,7 +25,7 @@ h1,h2,h3,p{margin:0}
 .footer__stage::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,var(--paper) 0%,rgb(241 241 238 / .96) 26%,rgb(241 241 238 / .72) 44%,rgb(241 241 238 / 0) 70%)}
 .footer__wordmark{position:absolute;left:50%;bottom:calc(-2 * var(--u));transform:translateX(-50%) scaleX(1.12);z-index:1;margin:0;font-size:calc(440 * var(--u));font-weight:600;line-height:.74;letter-spacing:-.065em;white-space:nowrap;pointer-events:none;user-select:none;color:rgb(232 234 250 / .4);background:linear-gradient(to bottom,rgb(255 255 255 / .78),rgb(214 218 246 / .36) 48%,rgb(255 255 255 / .62));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 calc(-1 * var(--u)) 0 rgb(255 255 255 / .55)) drop-shadow(0 0 calc(18 * var(--u)) rgb(190 200 255 / .45))}
 .footer__fog{position:absolute;inset:auto 0 0;z-index:2;height:17%;pointer-events:none;background:linear-gradient(to top,var(--mist) 0%,rgb(226 227 241 / .6) 30%,rgb(226 227 241 / 0) 100%)}
-.footer__content{position:relative;z-index:3;display:grid;grid-template-columns:calc(440 * var(--u)) calc(240 * var(--u)) calc(240 * var(--u)) 1fr;align-items:start;width:calc(1440 * var(--u));margin:0 auto;padding:calc(86 * var(--u)) calc(100 * var(--u)) 0 calc(160 * var(--u))}
+.footer__content{position:relative;z-index:3;display:grid;grid-template-columns:calc(440 * var(--u)) 1fr 1fr;align-items:start;width:calc(1440 * var(--u));margin:0 auto;padding:calc(86 * var(--u)) calc(100 * var(--u)) 0 calc(160 * var(--u))}
 .brand__logo{display:inline-flex;align-items:center;gap:calc(10 * var(--u));font-size:calc(17 * var(--u));font-weight:500;letter-spacing:-.02em}
 .brand__mark{display:grid;place-items:center;width:calc(30 * var(--u));height:calc(30 * var(--u));border-radius:calc(8 * var(--u));background:linear-gradient(to bottom,#2b2b2b,#0a0a0a 55%);box-shadow:0 calc(1 * var(--u)) calc(2 * var(--u)) rgb(0 0 0 / .25)}
 .brand__mark svg{width:70%;height:70%}
@@ -54,14 +54,14 @@ h1,h2,h3,p{margin:0}
 .motion-toggle:focus-visible{outline:2px solid #514b85;outline-offset:3px}
 @media (min-width:768px) and (max-width:1023px){
 .footer{--u:min(100vw / 1040,100svh / 672)}
-.footer__content{grid-template-columns:calc(400 * var(--u)) calc(190 * var(--u)) calc(210 * var(--u)) 1fr;width:calc(1040 * var(--u));padding:calc(64 * var(--u)) calc(40 * var(--u)) 0}
+.footer__content{grid-template-columns:calc(400 * var(--u)) 1fr 1fr;width:calc(1040 * var(--u));padding:calc(64 * var(--u)) calc(40 * var(--u)) 0}
 .brand__text{max-width:calc(350 * var(--u))}
 .footer__wordmark{font-size:calc(330 * var(--u));bottom:calc(10 * var(--u))}
 }
 @media (max-width:767px){
 .footer{--u:1px;display:flex;flex-direction:column;height:auto;min-height:100svh}
 .footer__stage::after{background:linear-gradient(to bottom,var(--paper) 0%,rgb(241 241 238 / .95) 50%,rgb(241 241 238 / .8) 68%,rgb(241 241 238 / 0) 90%)}
-.footer__content{grid-template-columns:auto auto auto;justify-content:space-between;column-gap:12px;row-gap:36px;width:100%;padding:40px 20px 0;margin-bottom:max(46vw,190px)}
+.footer__content{grid-template-columns:1fr 1fr;justify-content:space-between;column-gap:12px;row-gap:36px;width:100%;padding:40px 20px 0;margin-bottom:max(46vw,190px)}
 .brand{grid-column:1/-1}
 .brand__title{font-size:21px}
 .brand__text{max-width:34em;font-size:14px;padding-right:0}
@@ -106,14 +106,6 @@ h1,h2,h3,p{margin:0}
         <li><a href="https://www.lidde.exchange/">Exchange</a></li>
         <li><a href="https://scan.lidde.xyz">LiddeScan</a></li>
         <li><a href="https://33lyde.xyz">33lyde</a></li>
-      </ul>
-    </nav>
-    <nav class="col" aria-label="Resources">
-      <h2 class="col__title">Resources</h2>
-      <ul class="col__list">
-        <li><a href="https://github.com/mushee-io/lidde">Source code</a></li>
-        <li><a href="https://github.com/mushee-io/Lidde-scan">Explorer code</a></li>
-        <li><a href="https://github.com/mushee-io/88lyde">Agent code</a></li>
       </ul>
     </nav>
     <nav class="col" aria-label="Community">
